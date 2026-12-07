@@ -76,11 +76,12 @@ a:hover {
 .bar {
   position: sticky;
   top: 0;
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
+  background: rgba(240, 253, 250, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(13, 148, 136, 0.18);
   z-index: 50;
+  box-shadow: 0 4px 20px -2px rgba(13, 148, 136, 0.08);
 }
 
 .bar-in {
@@ -156,10 +157,23 @@ section:nth-of-type(even) {
 /* Hero */
 .hero {
   border-top: 0;
-  padding: 70px 0 90px;
-  background: linear-gradient(135deg, var(--teal-l) 0%, rgba(255, 255, 255, 1) 70%);
+  padding: 80px 0 100px;
+  background: 
+    radial-gradient(circle at 12% 25%, rgba(13, 148, 136, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 88% 75%, rgba(45, 212, 191, 0.15) 0%, transparent 55%),
+    linear-gradient(135deg, #f0fdfa 0%, #f8fafc 50%, #ffffff 100%);
   position: relative;
   overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(13, 148, 136, 0.15) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+  opacity: 0.65;
+  pointer-events: none;
 }
 
 .hero-in {
@@ -419,6 +433,81 @@ h1 {
 .plain li {
   margin-bottom: 8px;
   line-height: 1.6;
+}
+
+/* Projects Section Special Background */
+#projects {
+  background: 
+    radial-gradient(circle at 85% 15%, rgba(13, 148, 136, 0.16) 0%, transparent 50%),
+    radial-gradient(circle at 15% 85%, rgba(45, 212, 191, 0.16) 0%, transparent 55%),
+    linear-gradient(135deg, #f8fafc 0%, #f0fdfa 50%, #e0f2fe 100%);
+  position: relative;
+}
+
+#projects .card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Experience Section Background */
+#experience {
+  background: 
+    radial-gradient(circle at 15% 75%, rgba(13, 148, 136, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 85% 25%, rgba(45, 212, 191, 0.15) 0%, transparent 50%),
+    linear-gradient(135deg, #f0fdfa 0%, #e6fffa 50%, #f8fafc 100%);
+  position: relative;
+}
+
+#experience .card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* QA Samples Section Background */
+#samples {
+  background: 
+    radial-gradient(circle at 90% 20%, rgba(45, 212, 191, 0.16) 0%, transparent 50%),
+    radial-gradient(circle at 10% 80%, rgba(13, 148, 136, 0.14) 0%, transparent 50%),
+    linear-gradient(135deg, #f0fdfa 0%, #e6fffa 40%, #f8fafc 100%);
+  position: relative;
+}
+
+#samples .card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* QA Notes Section Background */
+#notes {
+  background: 
+    radial-gradient(circle at 20% 40%, rgba(13, 148, 136, 0.14) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(45, 212, 191, 0.14) 0%, transparent 50%),
+    linear-gradient(135deg, #f8fafc 0%, #e0f2fe 50%, #f0fdfa 100%);
+  position: relative;
+}
+
+#notes .card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Contact Section Background */
+#contact {
+  background: 
+    radial-gradient(circle at 80% 80%, rgba(45, 212, 191, 0.16) 0%, transparent 50%),
+    radial-gradient(circle at 20% 20%, rgba(13, 148, 136, 0.14) 0%, transparent 50%),
+    linear-gradient(135deg, #f0fdfa 0%, #e6fffa 60%, #ffffff 100%);
+  position: relative;
+}
+
+#contact .card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .grid {
@@ -819,4 +908,36 @@ footer p {
   margin-bottom: 6px;
   line-height: 1.6;
 }
+
+/* Justified Text Alignment */
+.card p,
+.modal-card p,
+.modal-qa-info li,
+.muted,
+.lead,
+.job li,
+.panel p,
+.panel ol,
+details p {
+  text-align: justify;
+}
+
+/* Card Hover Hint */
+.card-hint {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: color 0.2s ease;
+}
+
+.grid .card:hover .card-hint {
+  color: var(--teal);
+}
+
 

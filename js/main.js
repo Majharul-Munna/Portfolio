@@ -3,12 +3,12 @@
 
   // Track-record test run
   var checks = [
-    ["Test cases written for Detect AI", "80+", "pass"],
-    ["Defects logged in Jira", "40+", "pass"],
-    ["Critical issues fixed before release", "7+", "pass"],
-    ["API endpoints tested on TrustFinder", "10", "pass"],
-    ["Integration defects caught before release", "3", "bug"],
-    ["Apps tested across Android, iOS and web", "8", "pass"]
+    ["Total SQA test scenarios executed", "300+", "pass"],
+    ["Total defects logged in Jira", "100+", "pass"],
+    ["Critical pre-release bugs verified", "25+", "pass"],
+    ["API endpoints and test cases checked", "30+", "pass"],
+    ["Multi-device OS testing coverage", "15+", "pass"],
+    ["Tested mobile & web applications", "8", "pass"]
   ];
   var list = document.getElementById("checks");
   var runBtn = document.getElementById("runBtn");
